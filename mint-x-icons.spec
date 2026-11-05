@@ -1,5 +1,5 @@
 Name:		mint-x-icons
-Version:	1.7.9
+Version:	1.8.1
 Release:	1
 Source0:	https://github.com/linuxmint/mint-x-icons/archive/%{version}/%{name}-%{version}.tar.gz
 Summary:	Icon theme for Linux Mint
